@@ -38,25 +38,45 @@ AdGuard / ABP syntax.
 
 ---
 
+## Direct links
+
+**Block rules**
+
+| Type | URL |
+|---|---|
+| Direct | `https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+| Accelerated (ghfast) | `https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+| Fallback (gh-proxy) | `https://gh-proxy.com/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+
+**Allow rules**
+
+| Type | URL |
+|---|---|
+| Direct | `https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+| Accelerated (ghfast) | `https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+| Fallback (gh-proxy) | `https://gh-proxy.com/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+
+---
+
 ## Usage
 
 ```yaml
 filters:
   - enabled: true
-    url: https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt
     name: GOODBYEADS            # baseline, keep enabled
 
   - enabled: true
-    url: https://raw.githubusercontent.com/<user>/<repo>/main/shiyi-block.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt
     name: Shiyi block
 
 whitelist_filters:
   - enabled: true
-    url: https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/allow.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/allow.txt
     name: GOODBYEADS allow
 
   - enabled: true
-    url: https://raw.githubusercontent.com/<user>/<repo>/main/shiyi-allow.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt
     name: Shiyi allow
 ```
 

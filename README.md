@@ -38,6 +38,26 @@
 
 ---
 
+## 直达链接
+
+**拦截规则**
+
+| 类型 | 地址 |
+|---|---|
+| 标准 | `https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+| 加速（ghfast） | `https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+| 备用（gh-proxy） | `https://gh-proxy.com/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt` |
+
+**放行规则**
+
+| 类型 | 地址 |
+|---|---|
+| 标准 | `https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+| 加速（ghfast） | `https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+| 备用（gh-proxy） | `https://gh-proxy.com/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt` |
+
+---
+
 ## 使用
 
 在 AdGuard Home 里**同时**保留上游与本仓库：
@@ -45,20 +65,20 @@
 ```yaml
 filters:
   - enabled: true
-    url: https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt
     name: GOODBYEADS              # 基础，必须启用
 
   - enabled: true
-    url: https://raw.githubusercontent.com/<user>/<repo>/main/shiyi-block.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-block.txt
     name: 拾遗-拦截     # 本仓库
 
 whitelist_filters:
   - enabled: true
-    url: https://ghfast.top/raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/allow.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/allow.txt
     name: GOODBYEADS 放行
 
   - enabled: true
-    url: https://raw.githubusercontent.com/<user>/<repo>/main/shiyi-allow.txt
+    url: https://ghfast.top/https://raw.githubusercontent.com/liuzq2002/shiyi/main/shiyi-allow.txt
     name: 拾遗-放行     # 本仓库
 ```
 
