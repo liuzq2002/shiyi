@@ -1136,7 +1136,6 @@
 ||open.oppomobile.com^$important
 ||breeno.apps.coloros.com^$important
 ||fxltsbl.com^$important
-||map.baidu.com^$important
 ||tydevice.com^$important
 #针对下厨房App的广告拦截规则
 ||adtrack.qianwen.com^$important
@@ -1150,6 +1149,3 @@
 ||adn-plus.com.cn^$important
 ||com.bytedance.sdk.com^$important
 ||ugapi.alipay.com^$important
-
-! 以下注释对应的规则已删除（冲突/重复），仅保留注释备查
-#针对搜狗输入法的放行规则
