@@ -104,20 +104,6 @@ whitelist_filters:
 
 ---
 
-## 冲突处理
-
-同一域名同时出现在两个文件时，按"有误杀证据的一侧优先"：
-
-| 域名 | 处理 | 依据 |
-|---|---|---|
-| `tdid.m.qq.com` | 放行 | 网上国网 App 误杀 |
-| `toblog.ctobsnssdk.com` | 放行 | 网易游戏误杀 |
-| `i.meituan.com` | 放行 | 美团页面资源 |
-
-历史上还有 6 条修饰符写错的规则（`$importa`、`^important`），已修正为 `$important`。
-
----
-
 ## 误杀怎么自救
 
 ```text

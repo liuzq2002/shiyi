@@ -93,20 +93,6 @@ An `@@` rule without `$important` cannot override an `$important` block rule.
 
 ---
 
-## Conflict policy
-
-The side with evidence of a real breakage wins:
-
-| Domain | Kept | Evidence |
-|---|---|---|
-| `tdid.m.qq.com` | allow | State Grid app breakage |
-| `toblog.ctobsnssdk.com` | allow | NetEase games breakage |
-| `i.meituan.com` | allow | Meituan page resources |
-
-Six malformed modifiers were fixed to `$important`.
-
----
-
 ## False positives
 
 ```text
