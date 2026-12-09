@@ -136,7 +136,6 @@
 ||holvxfq.com^$important
 ||iymgmtq.com^$important
 ||eavztdi.com^$important
-||xn--*.com^$important
 ||jiejie51-*.cc^$important
 ||www.cnhan.com^$important
 ||qwcghh.kxlddy.com^$important
@@ -700,7 +699,6 @@
 ||dns.qiyipic.iqiyi.com^$important
 ||dns.weibo.cn^$important
 ||dns.jd.com^$important
-||dns.m.sm.cn^$important
 ||catdot.dianping.com^$important
 ||dot.api.idmzj.com^$important
 ||doh.iqiyi.com^$important
@@ -864,7 +862,6 @@
 ||lf*-data.volccdn.com^$important
 ||irs03.com^$important
 ||lighthouseapi3.dmall.com^$important
-||adn.tapapis.cn^$important
 ||yourongsj.com^$important
 ||halomobi.com^$important
 ||uodoo.com^$important
@@ -1149,3 +1146,7 @@
 ||adn-plus.com.cn^$important
 ||com.bytedance.sdk.com^$important
 ||ugapi.alipay.com^$important
+#针对神马搜索的广告拦截规则
+||dns.m.sm.cn^$important
+#针对决胜巅峰的广告拦截规则
+||adn.tapapis.cn^$important

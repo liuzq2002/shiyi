@@ -93,6 +93,17 @@ An `@@` rule without `$important` cannot override an `$important` block rule.
 
 ---
 
+## Priority
+
+**Allow wins.** When a domain or its parent matches both files, `allow` takes precedence:
+
+- allow rules carry `$important`, overriding `$important` block rules
+- to allow a parent but still block a subdomain, use `$denyallow`:
+  `@@||m.sm.cn^$important,denyallow=dns.m.sm.cn` + `||dns.m.sm.cn^$important`
+- without `denyallow`, the parent allow overrides the subdomain block and the block rule is dead weight
+
+---
+
 ## False positives
 
 ```text

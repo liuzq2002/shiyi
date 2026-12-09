@@ -104,6 +104,17 @@ whitelist_filters:
 
 ---
 
+## 优先级约定
+
+**放行优先。** 同一域名或父域同时命中拦截与放行时，以 `allow` 为准：
+
+- 放行规则统一带 `$important`，可以压过带 `$important` 的拦截
+- 需要"父域放行、子域仍拦"时，用 `$denyallow` 挖洞，两者同时生效：
+  `@@||m.sm.cn^$important,denyallow=dns.m.sm.cn` + `||dns.m.sm.cn^$important`
+- 若不用 `denyallow`，父域放行会整片压过子域拦截，此时应删除无效的拦截规则
+
+---
+
 ## 误杀怎么自救
 
 ```text
